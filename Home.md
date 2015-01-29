@@ -14,7 +14,7 @@ Check them out on Github! [https://github.com/ozgur/python-firebase](https://git
 
 You can also find a ton of documentation on Firebase's website [here](https://www.firebase.com/docs/)
 
-Passwords are hashed with RSA-SHA1 and no down conversion for security. Flask uses templates as its routs which makes for easy development. 
+Passwords are hashed with RSA-SHA1 and no down conversion for security. Flask uses templates as its routes which makes for easy development. 
 
 Security improvements will be coming within the next few weeks as well as full error features. The basics of the application are up and running! More documentation to follow! 
 
