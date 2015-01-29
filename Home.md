@@ -8,9 +8,11 @@ Its a CRUD (Create Read Update Delete) application. You must have Flask Installe
 
 [Dont know what Flask is? Check them out here!](http://flask.pocoo.org/)
 
-Also used in the application is Pythons-Firebase REST API
+**Also used in the application is Pythons-Firebase REST API Plugin**
 
 Check them out on Github! [https://github.com/ozgur/python-firebase](https://github.com/ozgur/python-firebase)
+
+You can also find a ton of documentation on Firebase's website [here](https://www.firebase.com/docs/)
 
 Passwords are hashed with RSA-SHA1 and no down conversion for security. Flask uses templates as its routs which makes for easy development. 
 
